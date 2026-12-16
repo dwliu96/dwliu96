@@ -1,16 +1,83 @@
-## Hi there 👋
+# Hi, I'm Danny Liu
 
-<!--
-**dwliu96/dwliu96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst | Business Intelligence | Data Visualization | Statistical Analysis**
 
-Here are some ideas to get you started:
+I am a Data Management and Analysis student at Bellevue College with an expected graduation date of March 2027. My interests include transforming complex datasets into meaningful insights, developing analytical models, and supporting evidence-based business decisions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My project experience includes healthcare analytics, digital marketing analytics, statistical modeling, customer sentiment analysis, and interactive dashboard development.
+
+I am currently seeking entry-level opportunities in data analytics, business intelligence, and research analytics.
+
+## Technical Skills
+
+| Area | Skills and Tools |
+|---|---|
+| Programming & Querying | SQL, R, Python |
+| Data Visualization | Tableau, Power BI, Matplotlib, Seaborn |
+| Data Management | Microsoft Excel, MySQL, Pandas, NumPy |
+| Statistical Analysis | Descriptive Statistics, Regression, ANOVA, Hypothesis Testing |
+| Machine Learning | Random Forest, Predictive Modeling, Cross-Validation |
+| Text Analytics | Sentiment Analysis, Text Mining |
+| Development Environments | RStudio, Jupyter Notebook, GitHub |
+| Business Analytics | KPI Development, Business Intelligence, Data Storytelling |
+
+## Featured Projects
+
+### Healthcare Expenditure and Utilization Analysis
+
+**R · Tableau · Predictive Modeling · Healthcare Analytics**
+
+Analyzed healthcare expenditures and service utilization across 22,431 respondents from the 2022 Medical Expenditure Panel Survey (MEPS).
+
+- Conducted exploratory data analysis, regression analysis, and Random Forest modeling.
+- Evaluated six Random Forest configurations and investigated missing-data handling and model performance.
+- Selected a 300-tree Random Forest model with 14 predictors.
+- Developed an interactive Tableau dashboard to communicate healthcare expenditure and utilization patterns.
+- Served as Project Manager and Lead Analyst for a collaborative healthcare analytics capstone.
+
+[View Healthcare Analytics Project](https://github.com/dwliu96/MEPS-Health-Analytics)
+
+### Sephora Digital Marketing Analytics
+
+**R · Tableau · Sentiment Analysis · Digital Marketing**
+
+Analyzed approximately 1.09 million historical Sephora customer reviews to identify customer sentiment, product-level patterns, and digital marketing opportunities.
+
+- Combined six CSV files and performed data cleaning, deduplication, and relational data joins.
+- Conducted lexicon-based sentiment analysis on a reproducible sample of 25,000 written reviews.
+- Investigated recurring topics in low-rated customer reviews.
+- Evaluated relationships between product prices and customer ratings using Spearman correlation.
+- Developed a Tableau dashboard and evidence-based marketing recommendations.
+
+[View Sephora Marketing Analytics Project](https://github.com/dwliu96/Sephora-Marketing-Analytics)
+
+## Education
+
+**Bellevue College**
+
+Data Management and Analysis
+
+Expected Graduation: March 2027
+
+Relevant areas of study:
+
+- Database Management and SQL
+- Statistical Analysis and Predictive Modeling
+- Business Intelligence and Data Visualization
+- Digital Marketing Analytics
+- Data Analytics Capstone
+
+## Professional Interests
+
+- Data Analytics
+- Business Intelligence
+- Healthcare and Research Analytics
+- Statistical and Predictive Modeling
+- Customer and Marketing Analytics
+- Data Visualization and Reporting
+
+## Connect With Me
+
+I am interested in opportunities to apply my analytical, technical, and problem-solving skills to real-world business challenges.
+
+[GitHub Portfolio](https://github.com/dwliu96)
