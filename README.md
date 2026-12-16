@@ -51,6 +51,20 @@ Analyzed approximately 1.09 million historical Sephora customer reviews to ident
 
 [View Sephora Marketing Analytics Project](https://github.com/dwliu96/Sephora-Marketing-Analytics)
 
+### Marketing Analytics Case Studies
+
+**Business Analytics · KPI Development · Experimental Design**
+
+Three academic papers exploring marketing measurement for a fictional e-commerce retailer, analytical tool selection, and A/B testing plans.
+
+- Evaluated Google Analytics 4, Power BI, and Tableau against business requirements and marketing KPIs.
+- Developed a four-week A/B testing proposal using a public e-commerce dataset.
+- Designed a randomized landing-page experiment with sample size planning, statistical power, and a one-sided two-proportion test.
+
+These papers document analytical planning and proposed experiments, not executed tests or measured commercial outcomes.
+
+[View Marketing Analytics Case Studies](https://github.com/dwliu96/Marketing-Analytics-Case-Studies)
+
 ## Education
 
 **Bellevue College**
